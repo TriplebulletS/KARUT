@@ -628,6 +628,66 @@
       background: #000;
     }
 
+    .work-media-link,
+    .ba-media-frame {
+      display: block;
+      position: relative;
+      min-width: 0;
+    }
+
+    .work-media-link .work-thumb {
+      border-radius: 8px;
+      border: 1px solid #d4def5;
+    }
+
+    .media-chip {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      padding: 3px 6px;
+      border-radius: 4px;
+      background: #1d2c59;
+      color: #fff !important;
+      font: 700 0.75rem/1.15 "Outfit", sans-serif !important;
+      letter-spacing: 0.025em;
+      pointer-events: none;
+    }
+
+    .ba-media-meta {
+      display: block;
+      margin-top: 3px;
+      color: #35507f !important;
+      font: 500 0.75rem/1.25 "Outfit", sans-serif !important;
+    }
+
+    .ba-video-link:hover .ba-video-title,
+    .ba-album-card:hover .ba-album-text {
+      text-decoration: underline;
+    }
+
+    .ba-video-link:focus-visible,
+    .ba-album-card:focus-visible,
+    .work-media-link:focus-visible {
+      outline: 2px solid #0876a2;
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .ba-media-grid .ba-video-link {
+      display: block;
+    }
+
+    .ba-media-grid .ba-video-title {
+      display: block;
+      margin-top: 4px;
+      overflow-wrap: anywhere;
+    }
+
+    .ba-media-grid .ba-cover-frame {
+      object-fit: contain;
+      background: #d8e4ee;
+    }
+
     .ba-video-title {
       font-size: 0.74rem;
       color: #2a3c73;
@@ -796,34 +856,59 @@
         <button class="close-btn" data-close>CLOSE</button>
       </div>
       <div class="modal-grid">
-        <article class="modal-item">
+        <article class="modal-item work-item">
+          <a class="work-media-link" href="https://www.youtube.com/watch?v=UeUNMbdJgT8" target="_blank" rel="noopener noreferrer" aria-label="Official remix video: Re:Destiny (KARUT Remix) · 1st Anniversary (2026.11.27)">
+            <img class="work-thumb" src="https://i.ytimg.com/vi/UeUNMbdJgT8/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+            <span class="media-chip" aria-hidden="true">▶ VIDEO</span>
+          </a>
           <div class="work-body">
             <strong><a class="work-title-link" href="https://www.youtube.com/watch?v=UeUNMbdJgT8" target="_blank" rel="noopener noreferrer">Chaos Zero Nightmare</a></strong>
             <span>Re:Destiny (KARUT Remix) · 1st Anniversary (2026.11.27)</span>
+            <a class="work-link" href="https://www.youtube.com/watch?v=UeUNMbdJgT8" target="_blank" rel="noopener noreferrer">Official remix video</a>
           </div>
         </article>
-        <article class="modal-item">
+        <article class="modal-item work-item">
+          <a class="work-media-link" href="https://www.youtube.com/watch?v=XQqV7MmWJXE&amp;t=103s" target="_blank" rel="noopener noreferrer" aria-label="Official preview: PISTOL SWORD (2026.09.16)">
+            <img class="work-thumb" src="https://i.ytimg.com/vi/XQqV7MmWJXE/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+            <span class="media-chip" aria-hidden="true">▶ VIDEO</span>
+          </a>
           <div class="work-body">
             <strong><a class="work-title-link" href="https://p.eagate.573.jp/game/2dx/34/" target="_blank" rel="noopener noreferrer">beatmania IIDX 34 ZINRAI</a></strong>
             <span>PISTOL SWORD (2026.09.16)</span>
+            <a class="work-link" href="https://www.youtube.com/watch?v=XQqV7MmWJXE&amp;t=103s" target="_blank" rel="noopener noreferrer">Official preview</a>
           </div>
         </article>
-        <article class="modal-item">
+        <article class="modal-item work-item">
+          <a class="work-media-link" href="https://www.youtube.com/watch?v=crJck5XGhE4" target="_blank" rel="noopener noreferrer" aria-label="Official music video: HyperdrivE (2026.06.12)">
+            <img class="work-thumb" src="https://i.ytimg.com/vi/crJck5XGhE4/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+            <span class="media-chip" aria-hidden="true">▶ VIDEO</span>
+          </a>
           <div class="work-body">
             <strong><a class="work-title-link" href="https://maimai.sega.jp/area/metropolis10/" target="_blank" rel="noopener noreferrer">maimai でらっくす</a></strong>
             <span>HyperdrivE (2026.06.12)</span>
+            <a class="work-link" href="https://www.youtube.com/watch?v=crJck5XGhE4" target="_blank" rel="noopener noreferrer">Official music video</a>
           </div>
         </article>
-        <article class="modal-item">
+        <article class="modal-item work-item">
+          <a class="work-media-link" href="https://www.youtube.com/watch?v=7_4rgrjMzMw" target="_blank" rel="noopener noreferrer" aria-label="Official DLC preview: Take Me Beyond · Origin Vol. 1 (2025.11.07)">
+            <img class="work-thumb" src="https://i.ytimg.com/vi/7_4rgrjMzMw/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+            <span class="media-chip" aria-hidden="true">▶ VIDEO</span>
+          </a>
           <div class="work-body">
             <strong><a class="work-title-link" href="https://store.onstove.com/en/games/102857" target="_blank" rel="noopener noreferrer">KALPA: Cosmic Symphony</a></strong>
             <span>Take Me Beyond · Origin Vol. 1 (2025.11.07)</span>
+            <a class="work-link" href="https://www.youtube.com/watch?v=7_4rgrjMzMw" target="_blank" rel="noopener noreferrer">Official DLC preview</a>
           </div>
         </article>
-        <article class="modal-item">
+        <article class="modal-item work-item">
+          <a class="work-media-link" href="https://www.youtube.com/watch?v=0l0GsHfdle8" target="_blank" rel="noopener noreferrer" aria-label="Official music video: In My Eyes · Lucent Soirée (2025.10.02)">
+            <img class="work-thumb" src="https://i.ytimg.com/vi/0l0GsHfdle8/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+            <span class="media-chip" aria-hidden="true">▶ VIDEO</span>
+          </a>
           <div class="work-body">
             <strong><a class="work-title-link" href="https://store.steampowered.com/app/4039770/EZ2ON_REBOOT__R__Lucent_Soiree_Music_Pack/" target="_blank" rel="noopener noreferrer">EZ2ON REBOOT : R</a></strong>
             <span>In My Eyes · Lucent Soirée (2025.10.02)</span>
+            <a class="work-link" href="https://www.youtube.com/watch?v=0l0GsHfdle8" target="_blank" rel="noopener noreferrer">Official music video</a>
           </div>
         </article>
         <article class="modal-item work-item">
@@ -921,8 +1006,8 @@
                     </a>
                   </div>
                   <div class="ba-video">
-                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=MIFGEBmJGeY" target="_blank" rel="noopener noreferrer">
-                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/MIFGEBmJGeY/hqdefault.jpg" alt="忍術研究部！只今参上！の巻。 thumbnail" />
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=8ox31TdsXDc" target="_blank" rel="noopener noreferrer">
+                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/8ox31TdsXDc/mqdefault.jpg" alt="忍術研究部！只今参上！の巻。 thumbnail" />
                       <span class="ba-video-title">忍術研究部！只今参上！の巻。</span>
                     </a>
                   </div>
@@ -939,20 +1024,20 @@
                     </a>
                   </div>
                   <div class="ba-video">
-                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=hILMTy0UTDw" target="_blank" rel="noopener noreferrer">
-                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/hILMTy0UTDw/hqdefault.jpg" alt="美食追求の道 ～いただきます！～ thumbnail" />
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=pTzTs79kRQw" target="_blank" rel="noopener noreferrer">
+                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/pTzTs79kRQw/mqdefault.jpg" alt="美食追求の道 ～いただきます！～ thumbnail" />
                       <span class="ba-video-title">美食追求の道 ～いただきます！～</span>
                     </a>
                   </div>
                   <div class="ba-video">
-                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=es7rgaAX-BE" target="_blank" rel="noopener noreferrer">
-                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/es7rgaAX-BE/hqdefault.jpg" alt="一緒の約束 thumbnail" />
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=K5GtdB1B2QU" target="_blank" rel="noopener noreferrer">
+                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/K5GtdB1B2QU/mqdefault.jpg" alt="一緒の約束 thumbnail" />
                       <span class="ba-video-title">一緒の約束</span>
                     </a>
                   </div>
                   <div class="ba-video">
-                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=i0PeHvBuNng" target="_blank" rel="noopener noreferrer">
-                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/i0PeHvBuNng/hqdefault.jpg" alt="夜明けのコーヒーの香り thumbnail" />
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=ccXqCPUhkCM" target="_blank" rel="noopener noreferrer">
+                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/ccXqCPUhkCM/mqdefault.jpg" alt="夜明けのコーヒーの香り thumbnail" />
                       <span class="ba-video-title">夜明けのコーヒーの香り</span>
                     </a>
                   </div>
@@ -963,14 +1048,14 @@
                     </a>
                   </div>
                   <div class="ba-video">
-                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=40nRbwz7NTE" target="_blank" rel="noopener noreferrer">
-                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/40nRbwz7NTE/hqdefault.jpg" alt="イマハカラメル ―Sweeten Up Later thumbnail" />
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=H8bPSnOYeOA" target="_blank" rel="noopener noreferrer">
+                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/H8bPSnOYeOA/mqdefault.jpg" alt="イマハカラメル ―Sweeten Up Later thumbnail" />
                       <span class="ba-video-title">イマハカラメル ―Sweeten Up Later</span>
                     </a>
                   </div>
                   <div class="ba-video">
-                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=1kjkh0svH4E" target="_blank" rel="noopener noreferrer">
-                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/1kjkh0svH4E/hqdefault.jpg" alt="発明！ロマン！Engineer Dream！！ thumbnail" />
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=qfQt9fRT56Y" target="_blank" rel="noopener noreferrer">
+                      <img class="ba-video-thumb" src="https://i.ytimg.com/vi/qfQt9fRT56Y/mqdefault.jpg" alt="発明！ロマン！Engineer Dream！！ thumbnail" />
                       <span class="ba-video-title">発明！ロマン！Engineer Dream！！</span>
                     </a>
                   </div>
@@ -988,29 +1073,140 @@
                   </div>
                 </div>
                 <span class="ba-label">OST Albums (Global / KR Release)</span>
-                <ul class="career-links">
-                  <li><a class="work-title-link" href="https://music.bugs.co.kr/album/20684785" target="_blank" rel="noopener noreferrer">1st Anniversary OST (2024)</a></li>
-                  <li><a class="work-title-link" href="https://music.bugs.co.kr/album/20733087" target="_blank" rel="noopener noreferrer">3.5th Anniversary OST (2025)</a></li>
-                  <li><a class="work-title-link" href="https://music.apple.com/us/album/blue-archive-4th-anniversary-original-soundtrack/1869503758" target="_blank" rel="noopener noreferrer">4th Anniversary OST (2026)</a></li>
-                  <li><a class="work-title-link" href="https://music.apple.com/us/album/blue-archive-4-5th-anniversary-original-soundtrack/6788705719" target="_blank" rel="noopener noreferrer">4.5th Anniversary OST (2026)</a></li>
-                </ul>
+                <div class="ba-albums">
+                  <a class="ba-album-card" href="https://music.bugs.co.kr/album/20684785" target="_blank" rel="noopener noreferrer">
+                    <img class="ba-album-cover" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/6a/4f/e56a4f00-ce73-9cd6-b8ee-e2ccc32e8e03/198704245695_Cover.jpg/400x400bb.jpg" alt="" loading="lazy" decoding="async" />
+                    <span class="ba-album-text">1st Anniversary OST (2024)</span>
+                  </a>
+                  <a class="ba-album-card" href="https://music.bugs.co.kr/album/20733087" target="_blank" rel="noopener noreferrer">
+                    <img class="ba-album-cover" src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/65/98/306598d5-a4a0-7efa-966c-1eaba36e9ba5/198704534584_Cover.jpg/400x400bb.jpg" alt="" loading="lazy" decoding="async" />
+                    <span class="ba-album-text">3.5th Anniversary OST (2025)</span>
+                  </a>
+                  <a class="ba-album-card" href="https://music.apple.com/us/album/blue-archive-4th-anniversary-original-soundtrack/1869503758" target="_blank" rel="noopener noreferrer">
+                    <img class="ba-album-cover" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/4c/43/fb4c430c-aefa-3c1f-3a2c-2f77d17be621/198704952968_Cover.jpg/400x400bb.jpg" alt="" loading="lazy" decoding="async" />
+                    <span class="ba-album-text">4th Anniversary OST (2026)</span>
+                  </a>
+                  <a class="ba-album-card" href="https://music.apple.com/us/album/blue-archive-4-5th-anniversary-original-soundtrack/6788705719" target="_blank" rel="noopener noreferrer">
+                    <img class="ba-album-cover" src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/17/ac/a117acd6-f3a6-9b40-ef3e-ca9c55cb69af/823375297369_Cover.jpg/400x400bb.jpg" alt="" loading="lazy" decoding="async" />
+                    <span class="ba-album-text">4.5th Anniversary OST (2026)</span>
+                  </a>
+                </div>
                 <span class="ba-label">Character Songs &amp; Vocal Works (2026)</span>
-                <ul class="career-links">
-                  <li><a class="work-title-link" href="https://music.bugs.co.kr/album/20811321" target="_blank" rel="noopener noreferrer">Starlight Connect · Trinity’s Vigilante Crew</a></li>
-                  <li><a class="work-title-link" href="https://lnk.to/QM1098" target="_blank" rel="noopener noreferrer">Protocol SUPERNOVA · Aris &amp; Kei (with EmoCosine)</a></li>
-                  <li><a class="work-title-link" href="https://ototoy.jp/_/default/p/3985036" target="_blank" rel="noopener noreferrer">特殊交易部はやめられない · 青春あんさんぶる Vol.19</a></li>
-                  <li><a class="work-title-link" href="https://dengekionline.com/article/202610/92036" target="_blank" rel="noopener noreferrer">宵にほどけて · 絆ダイアローグ Vol.29「キサキ」</a></li>
-                  <li><a class="work-title-link" href="https://www.teapaw.org/shatyou" target="_blank" rel="noopener noreferrer">Polaris Star · Start Your Engines! ending theme</a></li>
-                </ul>
+                <div class="ba-videos ba-media-grid">
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://music.bugs.co.kr/album/20811321" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/oKBJzW6Fa-c/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">AUDIO</span>
+                      </span>
+                      <span class="ba-video-title">Starlight Connect</span>
+                      <span class="ba-media-meta">Trinity’s Vigilante Crew · Digital release</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://lnk.to/QM1098" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/Pm4KSlf19pI/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">AUDIO</span>
+                      </span>
+                      <span class="ba-video-title">Protocol SUPERNOVA</span>
+                      <span class="ba-media-meta">Aris &amp; Kei · with EmoCosine · Digital release</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://ototoy.jp/_/default/p/3985036" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/7FwC_TXmKpM/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">AUDIO</span>
+                      </span>
+                      <span class="ba-video-title">特殊交易部はやめられない</span>
+                      <span class="ba-media-meta">青春あんさんぶる Vol.19 · Digital release</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://dengekionline.com/article/202610/92036" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb ba-cover-frame" src="https://cimg.kgl-systems.io/camion/files/dengeki/92036/a83d9abe6df7f402793808b8524af956a.jpg?x=640" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">DETAILS</span>
+                      </span>
+                      <span class="ba-video-title">宵にほどけて</span>
+                      <span class="ba-media-meta">絆ダイアローグ Vol.29「キサキ」 · Release details</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://www.teapaw.org/shatyou" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/IRDZNjBZLCg/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">CREDIT</span>
+                      </span>
+                      <span class="ba-video-title">Polaris Star</span>
+                      <span class="ba-media-meta">Start Your Engines! · Ending theme credit</span>
+                    </a>
+                  </div>
+                </div>
                 <span class="ba-label">Selected BGM &amp; Live Music (2026)</span>
-                <ul class="career-links">
-                  <li><a class="work-title-link" href="https://www.youtube.com/watch?v=9-Ylaoa1COY" target="_blank" rel="noopener noreferrer">STAGE STARTER · Blue Archive 3D LIVE opening</a></li>
-                  <li><a class="work-title-link" href="https://bluearchive.jp/news/newsJump/635" target="_blank" rel="noopener noreferrer">Deus ex Decagrammaton</a></li>
-                  <li><a class="work-title-link" href="https://bluearchive.jp/news/newsJump/643" target="_blank" rel="noopener noreferrer">The Tsuchinoko is Out There</a></li>
-                  <li><a class="work-title-link" href="https://bluearchive.jp/news/newsJump/660" target="_blank" rel="noopener noreferrer">Metal Armored Crab</a></li>
-                  <li><a class="work-title-link" href="https://bluearchive.jp/news/newsJump/670" target="_blank" rel="noopener noreferrer">Oriental Splash!</a></li>
-                  <li><a class="work-title-link" href="https://www.youtube.com/watch?v=GbzS6Hjmqdo" target="_blank" rel="noopener noreferrer">Sublimation · ブルアカらじお！ #138</a></li>
-                </ul>
+                <div class="ba-videos ba-media-grid">
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=9-Ylaoa1COY" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/9-Ylaoa1COY/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">▶ VIDEO</span>
+                      </span>
+                      <span class="ba-video-title">STAGE STARTER</span>
+                      <span class="ba-media-meta">Blue Archive 3D LIVE opening · Official video</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://bluearchive.jp/news/newsJump/635" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/TpOZO2gpGF8/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">GAME</span>
+                      </span>
+                      <span class="ba-video-title">Deus ex Decagrammaton</span>
+                      <span class="ba-media-meta">Main story · Game update</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://bluearchive.jp/news/newsJump/643" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/PKYB46sVmyU/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">GAME</span>
+                      </span>
+                      <span class="ba-video-title">The Tsuchinoko is Out There</span>
+                      <span class="ba-media-meta">Event lobby BGM · Event info</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://bluearchive.jp/news/newsJump/660" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/hkiEcfifvic/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">GAME</span>
+                      </span>
+                      <span class="ba-video-title">Metal Armored Crab</span>
+                      <span class="ba-media-meta">Total Assault · Game update</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://bluearchive.jp/news/newsJump/670" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/vIBcEUF-2NE/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">GAME</span>
+                      </span>
+                      <span class="ba-video-title">Oriental Splash!</span>
+                      <span class="ba-media-meta">嵐過天晴 · Game update</span>
+                    </a>
+                  </div>
+                  <div class="ba-video">
+                    <a class="ba-video-link" href="https://www.youtube.com/watch?v=GbzS6Hjmqdo" target="_blank" rel="noopener noreferrer">
+                      <span class="ba-media-frame">
+                        <img class="ba-video-thumb" src="https://i.ytimg.com/vi/GbzS6Hjmqdo/mqdefault.jpg" alt="" loading="lazy" decoding="async" />
+                        <span class="media-chip" aria-hidden="true">▶ RADIO</span>
+                      </span>
+                      <span class="ba-video-title">Sublimation</span>
+                      <span class="ba-media-meta">仮想適性試験 · ブルアカらじお！ #138</span>
+                    </a>
+                  </div>
+                </div>
               </div>
             </details>
           </div>
